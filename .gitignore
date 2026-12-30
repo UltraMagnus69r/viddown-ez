@@ -1,0 +1,16 @@
+dist/
+build/
+__pycache__/
+*.pyc
+*.pyo
+.rpmbuild/
+.debroot/
+.pkgroot/
+.stage/
+AppDir/
+*.AppImage
+.tools/
+*.mp4
+*.webm
+*.part
+*.ytdl

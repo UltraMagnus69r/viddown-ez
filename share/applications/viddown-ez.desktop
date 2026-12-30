@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=VidDown EZ
+Comment=Download videos from URLs
+Exec=viddown-ez
+Icon=viddown-ez
+Terminal=false
+Type=Application
+Categories=AudioVideo;Video;
+Keywords=video;download;youtube;tiktok;instagram;yt-dlp;
